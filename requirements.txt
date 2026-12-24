@@ -1,0 +1,35 @@
+# --- 1. Document Loader (PDF to Markdown) ---
+pymupdf
+langchain-pymupdf4llm
+rapidocr
+
+# --- 2. LangChain Core, Prompts & Text Splitters ---
+langchain
+langchain-core
+langchain-text-splitters
+
+# --- 3. Dense Embeddings (Gemini) ---
+google-genai
+langchain-google-genai
+
+# --- 4. Sparse BM25 & Reranker ---
+fastembed
+rank-bm25
+bm25s
+
+# --- 5. Vector Database (Qdrant) ---
+qdrant-client
+langchain-qdrant
+
+# --- 6. LLM (Groq) ---
+groq
+langchain-groq
+
+# --- 7. Config, Validation & Retries ---
+pydantic
+pydantic-settings
+python-dotenv
+tenacity
+
+# --- 8. Frontend UI ---
+streamlit

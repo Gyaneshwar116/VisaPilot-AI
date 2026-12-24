@@ -1,0 +1,431 @@
+/* Hide default Streamlit sidebar only — keep top header visible for the Deploy button */
+[data-testid="stSidebar"],
+[data-testid="collapsedControl"] {
+    display: none !important;
+}
+
+header[data-testid="stHeader"] {
+    background: #f8fafc !important;
+}
+
+.block-container {
+    max-width: 1140px;
+    padding-top: 3.8rem !important;
+    padding-bottom: 6rem !important;
+}
+
+/* --- Top SaaS Header --- */
+.vp-brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.vp-logo {
+    width: 38px;
+    height: 38px;
+    border-radius: 10px;
+    background: #0f172a;
+    color: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.15rem;
+    flex-shrink: 0;
+}
+
+.vp-title-row {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    line-height: 1.2;
+}
+
+.vp-title {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: #0f172a;
+}
+
+.vp-version {
+    font-size: 0.72rem;
+    font-weight: 600;
+    color: #475569;
+    background: #f1f5f9;
+    border: 1px solid #e2e8f0;
+    padding: 2px 9px;
+    border-radius: 999px;
+}
+
+.vp-subtitle {
+    font-size: 0.81rem;
+    color: #64748b;
+    margin-top: 2px;
+}
+
+.vp-header-pills {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: nowrap;
+}
+
+.vp-status-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    font-size: 0.74rem;
+    color: #334155;
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 9px;
+    padding: 6px 11px;
+    white-space: nowrap;
+}
+
+.vp-token-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    font-size: 0.74rem;
+    font-weight: 600;
+    color: #1d4ed8;
+    background: #eff6ff;
+    border: 1px solid #bfdbfe;
+    border-radius: 9px;
+    padding: 6px 11px;
+    white-space: nowrap;
+}
+
+.vp-token-pill.low {
+    color: #b45309;
+    background: #fffbeb;
+    border-color: #fde68a;
+}
+
+.vp-token-pill.empty {
+    color: #dc2626;
+    background: #fef2f2;
+    border-color: #fecaca;
+}
+
+.vp-green-dot {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: #10b981;
+    display: inline-block;
+    flex-shrink: 0;
+}
+
+/* --- Segmented Country & Visa Category Controls --- */
+.vp-filter-label {
+    font-size: 0.73rem;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    color: #64748b;
+    text-transform: uppercase;
+    padding-top: 0.45rem;
+}
+
+.st-key-country_row button,
+.st-key-visa_row button {
+    border-radius: 10px !important;
+    font-size: 0.84rem !important;
+    font-weight: 600 !important;
+    min-height: 2.2rem !important;
+    padding: 0.25rem 0.85rem !important;
+}
+
+.st-key-country_row button[kind="primary"] {
+    background: #2563eb !important;
+    border-color: #2563eb !important;
+    color: #ffffff !important;
+}
+
+.st-key-visa_row button[kind="primary"] {
+    background: #0f172a !important;
+    border-color: #0f172a !important;
+    color: #ffffff !important;
+}
+
+/* --- Dark Qdrant Filter Indicator Bar --- */
+.vp-qdrant-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 0.5rem 0 0.85rem 0;
+}
+
+.vp-qdrant-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: #0b1120;
+    color: #e2e8f0;
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    font-size: 0.78rem;
+    padding: 6px 13px;
+    border-radius: 9px;
+}
+
+.vp-isolation-note {
+    font-size: 0.78rem;
+    color: #64748b;
+}
+
+/* --- Underline Navigation Tabs --- */
+.st-key-nav_tabs {
+    border-bottom: 1px solid #e2e8f0;
+    margin-bottom: 0.9rem;
+}
+
+.st-key-nav_tabs button {
+    background: transparent !important;
+    border: none !important;
+    border-bottom: 2.5px solid transparent !important;
+    border-radius: 0 !important;
+    color: #475569 !important;
+    font-weight: 600 !important;
+    font-size: 0.9rem !important;
+    padding: 0.4rem 0.2rem 0.6rem 0.2rem !important;
+    box-shadow: none !important;
+}
+
+.st-key-nav_tabs button:hover {
+    color: #0f172a !important;
+}
+
+.st-key-nav_tabs button[kind="primary"] {
+    color: #2563eb !important;
+    border-bottom-color: #2563eb !important;
+}
+
+/* --- KPI Summary Cards (Compact) --- */
+.vp-kpi-card {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    padding: 10px 14px;
+    height: 100%;
+}
+
+.vp-kpi-label {
+    font-size: 0.72rem;
+    color: #64748b;
+    margin-bottom: 3px;
+}
+
+.vp-kpi-value {
+    font-size: 0.96rem;
+    font-weight: 700;
+    color: #0f172a;
+    line-height: 1.25;
+}
+
+/* --- Quick-Test & Red Cross-Country Trap Row (Compact) --- */
+.vp-section-label {
+    font-size: 0.76rem;
+    font-weight: 600;
+    color: #64748b;
+    margin: 0.7rem 0 0.35rem 0;
+}
+
+.st-key-quick_chips button,
+.st-key-quick_chips_2 button {
+    background: #ffffff !important;
+    border: 1px solid #e2e8f0 !important;
+    border-radius: 8px !important;
+    color: #0f172a !important;
+    font-size: 0.76rem !important;
+    font-weight: 500 !important;
+    line-height: 1.25 !important;
+    min-height: 2rem !important;
+    padding: 0.3rem 0.65rem !important;
+}
+
+.st-key-quick_chips button:hover,
+.st-key-quick_chips_2 button:hover {
+    border-color: #cbd5e1 !important;
+    background: #f8fafc !important;
+}
+
+.st-key-trap_btn button {
+    background: #fef2f2 !important;
+    border: 1px solid #fecaca !important;
+    border-radius: 8px !important;
+    color: #dc2626 !important;
+    font-size: 0.76rem !important;
+    font-weight: 600 !important;
+    line-height: 1.25 !important;
+    min-height: 2rem !important;
+    padding: 0.3rem 0.65rem !important;
+}
+
+.st-key-trap_btn button:hover {
+    background: #fee2e2 !important;
+    border-color: #fca5a5 !important;
+}
+
+/* --- Chat Rows & Bordered Response Cards --- */
+.vp-user-row {
+    display: flex;
+    align-items: flex-start;
+    gap: 11px;
+    margin: 1rem 0 0.6rem 0;
+}
+
+.vp-user-icon {
+    width: 28px;
+    height: 28px;
+    border-radius: 8px;
+    background: #f1f5f9;
+    border: 1px solid #e2e8f0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.85rem;
+    flex-shrink: 0;
+}
+
+.vp-user-text {
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: #0f172a;
+    padding-top: 2px;
+}
+
+.vp-ai-icon {
+    width: 28px;
+    height: 28px;
+    border-radius: 8px;
+    background: #0f172a;
+    color: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.85rem;
+    margin-top: 2px;
+}
+
+/* --- Micro Inline Citation Pills --- */
+a.vp-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    padding: 1px 6px;
+    margin: 0 2px;
+    border-radius: 6px;
+    font-size: 0.68rem;
+    font-weight: 600;
+    line-height: 1.35;
+    vertical-align: 1px;
+    text-decoration: none !important;
+    background: #eff6ff;
+    border: 1px solid #bfdbfe;
+    color: #1d4ed8 !important;
+    transition: background 0.15s ease;
+    white-space: nowrap;
+}
+
+a.vp-pill:hover {
+    background: #dbeafe;
+}
+
+a.vp-pill .vp-plus {
+    opacity: 0.78;
+    font-weight: 600;
+}
+
+/* --- Card Footer: Dotted Portal Link + Compact Sources Pill --- */
+.vp-card-divider {
+    border: none;
+    border-top: 1px solid #f1f5f9;
+    margin: 0.7rem 0 0.5rem 0;
+}
+
+a.vp-portal-link {
+    color: #0f172a !important;
+    text-decoration: none !important;
+    border-bottom: 1.5px dotted #64748b;
+    padding-bottom: 1px;
+}
+
+a.vp-portal-link:hover {
+    border-bottom-style: solid;
+    border-bottom-color: #2563eb;
+    color: #2563eb !important;
+}
+
+.vp-portal-note {
+    font-size: 0.84rem;
+    color: #475569;
+    padding-top: 4px;
+}
+
+[data-testid="stPopover"] > button {
+    border-radius: 8px !important;
+    padding: 0.15rem 0.7rem !important;
+    font-size: 0.76rem !important;
+    min-height: 1.8rem !important;
+    background: #f8fafc !important;
+    border: 1px solid #e2e8f0 !important;
+    color: #334155 !important;
+}
+
+/* --- Merged ChatGPT-Style Pill Input Bar --- */
+[data-testid="stBottom"],
+[data-testid="stBottom"] > div {
+    background: linear-gradient(to top, #f8fafc 78%, rgba(248, 250, 252, 0)) !important;
+    border-top: none !important;
+}
+
+[data-testid="stBottomBlockContainer"] {
+    max-width: 1140px !important;
+    margin: 0 auto !important;
+    padding: 0.35rem 1rem 1.1rem 1rem !important;
+    background: transparent !important;
+}
+
+[data-testid="stChatInput"] {
+    background: #ffffff !important;
+    border: 1px solid #d1d5db !important;
+    border-radius: 26px !important;
+    box-shadow: 0 2px 12px rgba(15, 23, 42, 0.06) !important;
+    padding: 4px 8px 4px 14px !important;
+    transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+[data-testid="stChatInput"]:focus-within {
+    border-color: #94a3b8 !important;
+    box-shadow: 0 4px 16px rgba(15, 23, 42, 0.09) !important;
+}
+
+[data-testid="stChatInput"] > div {
+    background: transparent !important;
+    border: none !important;
+}
+
+[data-testid="stChatInput"] textarea {
+    font-size: 0.92rem !important;
+    color: #0f172a !important;
+    background: transparent !important;
+}
+
+[data-testid="stChatInputSubmitButton"] {
+    background: #0f172a !important;
+    color: #ffffff !important;
+    border-radius: 999px !important;
+    width: 34px !important;
+    height: 34px !important;
+    margin-right: 2px !important;
+}
+
+[data-testid="stChatInputSubmitButton"]:hover {
+    background: #2563eb !important;
+}

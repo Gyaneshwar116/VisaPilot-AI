@@ -1,0 +1,29 @@
+# --- Secrets & API Keys 
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# --- Virtual Environment 
+venv/
+.venv/
+env/
+
+# --- Python Cache & Compiled Files 
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ruff_cache/
+
+# --- Raw PDFs 
+data/
+
+# --- Runtime State (keeps database/chunks_cache.json for Source Registry)
+database/token_usage.json
+
+# --- Local IDE & OS Files ---
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
